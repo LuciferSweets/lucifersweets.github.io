@@ -15,7 +15,7 @@ function actualizarCarrito() {
     const carritoTotal = document.getElementById('carrito-total');
 
     carritoLista.innerHTML = '';
-    let total = 200;
+    let total = 80;
     
     carrito.forEach((item, index) => {
         const li = document.createElement('li');
